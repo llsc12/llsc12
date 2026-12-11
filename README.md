@@ -1,5 +1,3 @@
-i love swift and swiftui, i hate py and js but i do use them
-
 i enjoy making cool tools and apps. im definitely not the best but the fun is worth it <3
 
 enjoy my work? please donate! thank you!
@@ -10,7 +8,6 @@ enjoy my work? please donate! thank you!
 > Now open source!<br>
 [Paicord](https://github.com/llsc12/Paicord)
 
-
 <img width="1397" height="754" alt="image" src="https://github.com/user-attachments/assets/32110786-a44c-4e2d-8072-10795aff9bd0" />
 
 ## DDBKit
@@ -20,6 +17,8 @@ enjoy my work? please donate! thank you!
 ## XRPC
 > good xcode rich presence that doesnt reopen xcode when you close it<br>
 [Repository](https://github.com/llsc12/XRPC)
+
+<img width="284" height="136" alt="image" src="https://github.com/user-attachments/assets/290f4366-1db3-44d9-aad8-9d0d6a7b4ab2" />
 
 ## SwitchRPC
 > RPC tool for Nintendo Switch, has some Swift in it!<br>
